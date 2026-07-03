@@ -1,0 +1,236 @@
+@charset "utf-8";
+
+#wrap{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+header{
+    width: 100%;
+    position: relative;
+    border-bottom: 1px solid #ddd;
+}
+
+.header_bg{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6rem;
+    background-color: #fff;
+    z-index: 999;
+    transition: height 0.3s ease-in-out;
+    overflow: hidden;
+
+}
+.header_bg.on{
+    height: 39.5rem;
+}
+
+header .inner{
+    width: 136rem;
+    height: 6rem;
+    margin: 1.5rem auto 0;
+    display: flex;
+}
+
+.logo{
+    width: 22.6rem;
+    height: 3.7rem;
+    margin-right: 0.5rem;
+}
+
+nav{
+    height: 6rem;
+}
+.top_menu{
+    display: flex;
+    margin: 0 auto;
+}
+
+.top_menu > li{}
+.top_menu > li > a{
+    font-size: 2rem;
+    display: block;
+    text-align: center;
+    padding: 1.5rem 1.9rem 1rem;
+    font-family: 'NotoSans-Medium';
+}
+
+.top_sub_menu{
+    display: block;
+    opacity: 1;
+    padding: 2rem 0.4rem;
+    transition: 0.2s;
+}
+.top_sub_menu.on{
+    opacity: 1;
+}
+
+.top_sub_menu > li{
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    margin-top: 1.1rem;
+    text-align: center;
+    padding: 0 0.5rem;
+}
+.top_sub_menu > li > a{
+    text-align: center;
+    font-size: 1.4rem;
+    line-height: 3rem;
+}
+
+.search_wrap{
+    display: flex;
+}
+
+.search_wrap a{
+    display: block;
+    width: 2rem;
+    height: 2rem;
+}
+
+.top_right_btn{
+    display: flex;
+}
+
+main{
+    margin-top: 7.5rem;
+}
+
+main .inner{
+    width: 100rem;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+
+main .visual{
+    width: 100%;
+    height: 100%;
+    background-color: #f4f7ff;
+}
+main .visual .inner{
+    position: relative;
+}
+
+.title_img_wrap{
+    width: 100%;
+    height: 7.5rem;
+    background: url("../img/title_img_pc.png") no-repeat center / contain;
+    margin: 0 auto;
+}
+
+.title_bg_wrap{
+    position: absolute;
+    background: url("../img/title_img_bg.png") no-repeat center / contain;
+    width: 18rem;
+    height: 11rem;
+    right: -10%;
+    top: 0;
+}
+
+
+.main_content_wrap{
+    width: 100%;
+}
+
+.main_content_wrap .inner{
+    /* border: 1px solid red; */
+    height: 32rem;
+    display: flex;
+    padding: 0;
+    margin: 3rem auto
+}
+
+.main_slide_wrap.swiper-container{
+    width: 39rem;
+    /* border: 1px solid blue; */
+    height: 100%;
+    margin: 0;
+}
+
+.main_slide_item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.main_business_wrap{
+    width: 61rem;
+    padding-left: 2rem;
+    /* border: 1px solid black; */
+}
+
+.main_business_wrap > h2{
+    font-size: 2rem;
+    padding-bottom: 1rem;
+    font-family: 'NotoSans-Medium';
+    font-weight: 500;
+    display: block;
+    height: 3.4rem;
+}
+
+.main_business_list{
+    width: 59rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.main_business_list > li{
+    width: 31%;
+    background-color: #f4f7ff;
+    margin-bottom: 1.5rem;
+    border-radius: 0.6rem;
+    border: 1px solid #d2ddfa;
+}
+
+.main_business_list > li:nth-of-type(n+4){
+    margin-bottom: 0;
+}
+
+.main_business_list > li > a{
+    width: 100%;
+    height: 13.3rem;
+    padding: 3rem 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main_business_list > li > a > .main_business_icon{
+    display: block;
+    width: 6rem;
+    height: 4.5rem;
+    margin-bottom: 1rem;
+}
+
+.main_business_list > li:nth-of-type(1) > a > .main_business_icon{
+    background: url("../img/icon_main01.png") no-repeat center / contain;
+}
+.main_business_list > li:nth-of-type(2) > a > .main_business_icon{
+    background: url("../img/icon_main02.png") no-repeat center / contain;
+}
+.main_business_list > li:nth-of-type(3) > a > .main_business_icon{
+    background: url("../img/icon_main03.png") no-repeat center / contain;
+}
+.main_business_list > li:nth-of-type(4) > a > .main_business_icon{
+    background: url("../img/icon_main04.png") no-repeat center / contain;
+}
+.main_business_list > li:nth-of-type(5) > a > .main_business_icon{
+    background: url("../img/icon_main05.png") no-repeat center / contain;
+}
+.main_business_list > li:nth-of-type(6) > a > .main_business_icon{
+    background: url("../img/icon_main06.png") no-repeat center / contain;
+}
+
+.main_business_list > li > a > p{
+    color: #022e8f;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
