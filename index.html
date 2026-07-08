@@ -97,18 +97,22 @@
                         </ul>
                     </nav>
                     <div class="search_wrap">
-                        <a href="#">&#8981;</a>
-                        <a href="#">&#9776;</a>
+                        <a href="#" class="btn_search"></a>
+                        <a href="#" class="btn_menu"></a>
                     </div>
                     <div class="top_right_wrap">
                         <ul class="top_right_btn">
-                            <li>
-                                <a href="#">&#128100; LOGIN
-                                </a>
-                            </li>
-                            <li><a href="#">&#128100; ENGLISH</a></li>
+                            <li><a href="#">LOGIN</a></li>
+                            <li><a href="#">ENGLISH</a></li>
                         </ul>                        
                     </div>
+                </div>
+            </div>
+            <div class="search_box">
+                <div class="inner">
+                    <input type="text" placeholder="검색어를 입력하세요">
+                        <button type="submit"><span></span>검색</button>
+                        <span></span>
                 </div>
             </div>            
         </header>
@@ -119,6 +123,7 @@
                     <div class="title_bg_wrap"></div>
                 </div>                
             </section>
+
             <section class="main_content_wrap">
                 <div class="inner">
                     <div class="main_slide_wrap swiper-container">
@@ -134,6 +139,11 @@
                             <li class="swiper-slide"><a href="#"><div class="main_slide_item"><img src="img/slide_img09.png" alt="#"></div></a></li>
                             <li class="swiper-slide"><a href="#"><div class="main_slide_item"><img src="img/slide_img10.png" alt="#"></div></a></li>
                             <li class="swiper-slide"><a href="#"><div class="main_slide_item"><img src="img/slide_img11.png" alt="#"></div></a></li>
+                        </ul>
+                        <ul class="slide_control_btn">
+                            <li><button class="swiper-button-prev slide_prev_btn"></button></li>
+                            <li><button class="swiper-button-next slide_next_btn"></button></li>
+                            <li><button class="play_stop_button"></button></li>
                         </ul>
                     </div>
                     <div class="main_business_wrap">
@@ -184,19 +194,225 @@
                     </div>
                 </div>                
             </section>
-            <section class="task_wrap">
-                <div class="inner"></div>
+
+            <section class="notice_wrap">
+                <div class="inner">
+                    <div class="notice_area">
+                        <ul class="notice_tab_list">
+                            <li class="notice_tab_item active">
+                                <a href="#">공지사항</a>
+                                <div class="notice_tab_cont">
+                                    <ul class="notice_list">
+                                        <li><a href="#">AX+5G 특화망 융합 세미나(2차) 개최 안내 '26.7.9.(목)</a><span class="notice_date">2026-07-03</span></li>
+                                        <li><a href="#">웹툰으로 보는 이해충돌방지법 사례집</a><span class="notice_date">2026-06-30</span></li>
+                                        <li><a href="#">2026년도 해외진출형 방송콘텐츠 기획개발 지원 사업 저작권 보유 현황</a><span class="notice_date">2026-06-22</span></li>
+                                        <li><a href="#">2026년도 해외진출형 방송콘텐츠 기획개발 지원 사업 선정 결과 공지</a><span class="notice_date">2026-06-22</span></li>
+                                        <li><a href="#">[시스템 작업 공지] 홈페이지 본인 인증 서비스 일시 중단 안내</a><span class="notice_date">2026-06-19</span></li>
+                                        <li><a href="#">2026년 차세대 특화망 사전검증(PoC) 지원 사업 수요기업 모집 공모</a><span class="notice_date">2026-06-17</span></li>
+                                        <li><a href="#">[결과공고]「2026 ICT넥스트 크루(대학생 서포터즈)」선정 결과</a><span class="notice_date">2026-06-13</span></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="notice_tab_item">
+                                <a href="#">채용공고</a>
+                                <div class="notice_tab_cont">
+                                    <ul class="notice_list">
+                                        <li><a href="#">(2026년도 2분기) 신규채용 직원 친인척 해당여부 공개</a><span class="notice_date">2026-07-01</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원 휴직 대체인력(대체인력뱅크) 채용 최종합격자 공고</a><span class="notice_date">2026-07-01</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원 경력·신입 직원 채용 최종합격자 공고</a><span class="notice_date">2026-07-01</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원 개방형직위 채용 공고</a><span class="notice_date">2026-06-30</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원 휴직 대체인력(대체인력뱅크) 채용 1차 전형 합격자 발표 및 2차 전...</a><span class="notice_date">2026-06-19</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원 경력·신입 채용 1차 전형 합격자 발표 및 2차 전형 일정안내</a><span class="notice_date">2026-06-19</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원 휴직 대체인력(대체인력뱅크) 채용 공고</a><span class="notice_date">2026-05-28</span></li>
+                                    </ul>
+                                    <a href="#" class="notice_more_btn" title="더보기">+</a>
+                                </div>
+                            </li>
+                            <li class="notice_tab_item">
+                                <a href="#">동향자료</a>
+                                <div class="notice_tab_cont">
+                                    <ul class="notice_list">
+                                        <li><a href="#">2026 미디어 이슈&트렌드 Vol.74</a><span class="notice_date">2026-06-29</span></li>
+                                        <li><a href="#">2026 미디어 이슈&트렌드 Vol.73</a><span class="notice_date">2026-04-27</span></li>
+                                        <li><a href="#">2026 미디어 이슈&트렌드 Vol.72</a><span class="notice_date">2026-02-27</span></li>
+                                        <li><a href="#">2025 미디어 이슈&트렌드 Vol.71</a><span class="notice_date">2025-12-29</span></li>
+                                        <li><a href="#">2025 미디어 이슈&트렌드 Vol.70</a><span class="notice_date">2025-10-27</span></li>
+                                        <li><a href="#">2025 미디어 이슈&트렌드 Vol.69</a><span class="notice_date">2025-08-22</span></li>
+                                        <li><a href="#">2025 미디어 이슈&트렌드 Vol.68</a><span class="notice_date">2025-06-30</span></li>
+                                    </ul>
+                                    <a href="#" class="notice_more_btn" title="더보기">+</a>
+                                </div>
+                            </li>
+                            <li class="notice_tab_item">
+                                <a href="#">입찰공고</a>
+                                <div class="notice_tab_cont">
+                                    <ul class="notice_list">
+                                        <li><a href="#">(입찰공고) K-글로벌 오디오 플랫폼 구축 및 시범 운영</a><span class="notice_date">2026-07-03</span></li>
+                                        <li><a href="#">(사전규격 공개) K-글로벌 오디오 플랫폼 구축 및 시범 운영</a><span class="notice_date">2026-06-29</span></li>
+                                        <li><a href="#">(재입찰공고) 2026년 방송콘텐츠 사업 현황 조사</a><span class="notice_date">2026-06-22</span></li>
+                                        <li><a href="#">(입찰공고) 2026년 차세대 미디어 페스티벌 운영</a><span class="notice_date">2026-06-18</span></li>
+                                        <li><a href="#">(재공모) 2026년 추가 주파수 이용기반 조성 사업 위탁연구과제 재공모</a><span class="notice_date">2026-06-18</span></li>
+                                        <li><a href="#">(입찰공고) KCA 경영전략 및 성과관리체계 고도화</a><span class="notice_date">2026-06-16</span></li>
+                                        <li><a href="#">(사전규격공개) KCA 경영전략 및 성과관리체계 고도화</a><span class="notice_date">2026-06-10</span></li>
+                                    </ul>
+                                    <a href="#" class="notice_more_btn" title="더보기">+</a>
+                                </div>
+                            </li>
+                            <li class="notice_tab_item">
+                                <a href="#">KCA뉴스</a>
+                                <div class="notice_tab_cont">
+                                    <ul class="notice_list">
+                                        <li><a href="#">한국방송통신전파진흥원, 인공지능(AI) 시대 전파데이터 분야 공공-민간 협력 확대를 위한 ...</a><span class="notice_date">2026-02-23</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원, 환경경영시스템 (ISO 14001) 국제인증 획득</a><span class="notice_date">2026-02-23</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원-한국승강기안전공단 승강기 통신 사각지대 없앤다.</a><span class="notice_date">2026-02-23</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원, 생활무전기 디지털 전환 정책 홍보단 모집</a><span class="notice_date">2026-02-23</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원,'전자파 측정기 대여서비스'만족도 90.6%, 전자파 안심 수준도 크...</a><span class="notice_date">2026-02-23</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원, '초격차 스타트업 프로젝트' 분야별 참여기업 모집</a><span class="notice_date">2026-02-23</span></li>
+                                        <li><a href="#">한국방송통신전파진흥원, 인공지능(AI)의 효과적 활용을 위한 「심층 조사(딥리서치) 업무 ...</a><span class="notice_date">2026-02-23</span></li>
+                                    </ul>
+                                    <a href="#" class="notice_more_btn" title="더보기">+</a>
+                                </div>
+                            </li>
+                        </ul>
+                        <a href="#" class="notice_more_btn">+</a>
+                    </div>
+                    <div class="notice_side">
+                        <div class="notice_btn_wrap">
+                            <a href="#" class="notice_btn_item"><span class="notice_btn_icon"></span>KCA안전경영</a>
+                            <a href="#" class="notice_btn_item"><span class="notice_btn_icon"></span>안전보건방침</a>
+                        </div>
+                        <div class="notice_banner_wrap">
+                            <div class="notice_banner_slide swiper-container">
+                                <ul class="notice_banner_list swiper-wrapper">
+                                    <li class="swiper-slide">
+                                        <img src="img/notice_slide_img01.png" alt="2026년 여름철 재난·안전위험요소 집중신고기간" class="notice_banner_img">
+                                        <p class="notice_banner_txt">안전보건 및 정보보호 활동 2026년 여름철 재난·안전위험요소 집중신고기간('26.6.1. ~ 8.31.)</p>
+                                    </li>
+                                    <li class="swiper-slide">
+                                        <img src="img/notice_slide_img02.png" alt="2026년 집중안전점검 실시" class="notice_banner_img">
+                                        <p class="notice_banner_txt">2026년 집중안전점검 실시</p>
+                                    </li>
+                                    <li class="swiper-slide">
+                                        <img src="img/notice_slide_img03.png" alt="긴급! 공공기관 사칭 사기 주의보" class="notice_banner_img">
+                                        <p class="notice_banner_txt">긴급! 공공기관 사칭 사기 주의보</p>
+                                    </li>
+                                </ul>
+                                <div class="notice_banner_control">
+                                    <button type="button" class="notice_banner_prev swiper-button-prev"></button>
+                                    <button type="button" class="notice_banner_next swiper-button-next"></button>
+                                </div>
+                                <div class="notice_banner_pager swiper-pagination"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </section>
+
+            <section class="task_wrap">
+                <strong class="task_tit">KCA 업무 사이트</strong>
+                <ul class="task_list">
+                    <li><a href="#"><span class="task_icon"></span><span class="task_txt">무선국검사</span></a></li>
+                    <li><a href="#"><span class="task_icon"></span><span class="task_txt">국가기술자격검정</span></a></li>
+                    <li><a href="#"><span class="task_icon"></span><span class="task_txt">주파수 종합정보시스템</span></a></li>
+                    <li><a href="#"><span class="task_icon"></span><span class="task_txt">전자파안전정보</span></a></li>
+                    <li><a href="#"><span class="task_icon"></span><span class="task_txt">기금사업관리시스템</span></a></li>
+                    <li><a href="#"><span class="task_icon"></span><span class="task_txt">빛마루방송지원단</span></a></li>
+                    <li><a href="#"><span class="task_icon"></span><span class="task_txt">이음5G지원센터</span></a></li>
+                    <li><a href="#"><span class="task_icon"></span><span class="task_txt">정보공개</span></a></li>
+                </ul>
+            </section>
+
             <section class="etc_wrap">
-                <div class="inner"></div>
+                <div class="inner">
+                    <div class="etc_banner_wrap">
+                        <div class="etc_banner_slide_wrap swiper-container">
+                            <ul class="etc_banner_slide_list swiper-wrapper">
+                                <li class="swiper-slide"><a href="#"><div class="etc_banner_slide_item"><img src="img/etc_slide_img01.jpg" alt="#"></div></a></li>
+                                <li class="swiper-slide"><a href="#"><div class="etc_banner_slide_item"><img src="img/etc_slide_img02.jpg" alt="#"></div></a></li>
+                            </ul>
+                            <ul class="slide_control_btn">
+                                <li><button class="swiper-button-prev slide_prev_btn"></button></li>
+                                <li><button class="swiper-button-next slide_next_btn"></button></li>
+                                <li><button class="play_stop_button"></button></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="etc_info_wrap">
+                        <ul class="etc_info_list">
+                            <li>
+                                <ul class="etc_sns_list">
+                                    <li>
+                                        <a href="#">
+                                            <img src="img/sns_facebook.png" alt="">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <img src="img/sns_insta.png" alt="">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <img src="img/sns_youtube.png" alt="">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <img src="img/sns_blog.png" alt="">
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>      
+                            <li>
+                                <a href="#" class="etc_link_btn">생각더하기 <strong>(제안/민원/신고)</strong></a>
+                            </li>
+                            <li>
+                                <a href="#" class="etc_link_btn">화상회의실 예약</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="etc_menu_wrap">
+                        <ul class="etc_menu_list">
+                            <li><a href="#">준공(변경)<br>검사신청</a></li>
+                            <li><a href="#">연간<br>검정계획</a></li>
+                            <li><a href="#">생활환경 전자파<br>측정서비스 신청</a></li>
+                            <li><a href="#">ICT기금<br>세부지침</a></li>
+                        </ul>
+                    </div>
+                </div>
             </section>
         </main>
         <footer>
-            <div class="footer_menu">
-                <div class="inner"></div>
+            <div class="footer_wrap">
+                <div class="inner">
+                    <ul class="footer_menu_list">
+                        <li><a href="#">이용약관</a></li>
+                        <li><a href="#"><span>개인정보처리방침</span></a></li>
+                        <li><a href="#">이메일무단수집거부</a></li>
+                        <li><a href="#">저작권정책</a></li>
+                        <li><a href="#">오시는길</a></li>
+                        <li><a href="#">홈페이지개선의견</a></li>
+                        <li><a href="#">정보공개 모니터링(개선의견)</a></li>
+                        <li><a href="#">전문가등록</a></li>
+                    </ul>
+                    <a href="#wrap" class="btn_top">
+                        <img src="/img/footer_arrow.jpg" alt="">
+                    </a>
+                </div>
             </div>
-            <div class="policy_wrap">
-                <div class="inner"></div>
+            <div class="bottom_wrap">
+                <div class="inner">
+                    <img src="/img/footer_logo.png" alt="">
+                    <ul class="bottom_info">
+                        <li>(58324)전남광주통합특별시 나주시 빛가람로 760(빛가람동) 한국방송통신전파진흥원</li>
+                        <li>대표전화 : 1899-5599 (자격검정문의 : 1688-0013) 팩스 : 061-350-1370</li>
+                        <li>COPYRIGHT© 2019 KOREA COMMUNICATIONS AGENCY. ALL RIGHTS RESERVED.</li>
+                    </ul>
+                    <div class="bottom_link">
+                        <img src="/img/footer_qc.png" alt="">
+                        <img src="/img/footer_kisia.jpg" alt="">
+                    </div>
+                </div>
             </div>
         </footer>
     </div>
