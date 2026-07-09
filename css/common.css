@@ -198,13 +198,29 @@ nav{
     border-radius: 0.5rem;
     outline: none;
     border: none;
+    position: relative;
+    cursor: pointer;
+    color: #435fd8;
+    font-size: 1.5rem;
 }
 
-.search_box button span::before{
+.search_box .search_icon::before{
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translateY(-50%) rotateY(180deg);
     content: "\2315";
     display: inline-block;
     font-size: 2.6rem;
-    transform: rotateY(180deg) translateY(-1px);
+}
+
+.search_box .close_icon::before{
+    content: "\2716";
+    display: inline-block;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #fff;
+    padding-top: 0.5rem;
 }
 
 main{
@@ -322,7 +338,7 @@ main .visual .inner{
 }
 
 .main_business_wrap{
-    width: 61rem;
+    flex: 1 1 61rem;
     padding-left: 2rem;
 }
 
@@ -336,7 +352,7 @@ main .visual .inner{
 }
 
 .main_business_list{
-    width: 59rem;
+    flex: 1 1 59rem;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -898,4 +914,106 @@ main .visual .inner{
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+
+@media (max-width: 1420px){
+
+    .header_bg .inner{
+        justify-content: space-between;
+    }
+    .top_menu{
+        display: none;
+    }
+    .top_right_wrap{
+        display: none;
+    }
+
+    .search_wrap{
+        position: static;
+
+    }
+
+    .title_img_wrap{
+        background: url("../img/title_img_m.png") no-repeat center / contain;
+    }
+    .title_bg_wrap{
+        display: none;
+    }
+
+    main .inner{
+        padding: 2rem 1.5rem;
+        width: 100%;
+    }
+
+    main .visual .inner{
+        padding: 2rem 0;
+        justify-content: space-between;
+    }
+
+    .main_content_wrap .inner {
+        justify-content: space-between;
+        padding: 2rem 1.5rem;
+    }
+
+    .notice_wrap .inner {
+        padding: 2rem 1.5rem;
+    }
+
+    .notice_area {
+        width: 60%;
+    }
+    .notice_side {
+        width: 38%;
+    }
+
+    .notice_banner_wrap {
+        width: 100%;
+    }
+
+    .task_wrap {
+        padding: 0 1.5rem;
+    }
+
+    .task_list{
+        width: 100%;
+    }
+
+    .etc_wrap .inner{
+        padding: 2rem 1.5rem;
+    }
+
+    .etc_banner_wrap{
+        display: none;
+    }
+
+    .etc_info_wrap{
+        width: 45%;
+    }
+
+    .etc_menu_wrap{
+        width: 52%;
+    }
+
+    .footer_wrap{
+        height: auto;
+    }
+    .footer_wrap .inner{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .footer_menu_list li + li {
+        border-left: none;
+    }
+
+    .footer_menu_list li a {
+        font-size: 1.2rem;
+    }
+
+    .footer_wrap .inner .btn_top {
+        position: static;
+        display: flex;
+        justify-content: center;
+    }
 }

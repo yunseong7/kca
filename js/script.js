@@ -83,4 +83,8 @@ $(function () {
             $(".top_sub_menu").toggleClass("on");
         }
     );
+
+    $(".close_icon").on("click", function () {
+        $(".search_box").removeClass("on");
+    });
 });
