@@ -87,4 +87,29 @@ $(function () {
     $(".close_icon").on("click", function () {
         $(".search_box").removeClass("on");
     });
+
+    // 탭메뉴로 인해 해결이 어려워 gpt에게 도움 요청함.
+    function noticeHeight() {
+        var h =
+            $(".notice_tab_list").outerHeight() +
+            $(".notice_tab_item.active .notice_tab_cont").outerHeight() +
+            20;
+
+        $(".notice_area").height(h);
+    }
+
+    noticeHeight();
+
+    $(".notice_tab_item > a").on("click", function(e){
+        e.preventDefault();
+
+        $(".notice_tab_item").removeClass("active");
+        $(this).parent().addClass("active");
+
+        noticeHeight();
+    });
+
+    $(window).on("resize", function(){
+        noticeHeight();
+    });
 });

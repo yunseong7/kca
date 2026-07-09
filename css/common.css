@@ -648,11 +648,13 @@ main .visual .inner{
     line-height: 3.2rem;
     color: #292929;
 }
-.task_list{
+/* .task_list{
     display: flex;
     width: 100rem;
     margin: 0 auto;
     margin-top: 2.5rem;
+    flex-wrap: wrap;
+    justify-content: flex-start;
 }
 .task_list li{
     flex: 1 1 12.5rem;
@@ -662,6 +664,24 @@ main .visual .inner{
 .task_list a{
     display: inline-block;
     vertical-align: top;
+} */
+
+.task_list{
+    display: grid;
+    width: 100rem;
+    margin: 2.5rem auto 0;
+    grid-template-columns: repeat(8, 1fr);
+}
+
+.task_list li{
+    display: flex;
+    justify-content: center;
+}
+
+.task_list a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 .task_icon{
     display: block;
@@ -774,20 +794,25 @@ main .visual .inner{
 .etc_sns_blog{
     background-color: #03c75a;
 }
-.etc_link_btn{
+.etc_info_list > li{
     display: block;
     width: 100%;
     padding: 1.5rem 0;
-    border: 1px solid #ddd;
-    border-radius: 0.5rem;
+    border: 1px solid #efefef;
     text-align: center;
     font-size: 1.6rem;
     color: #666;
     font-weight: 700;
 }
-.etc_link_btn + .etc_link_btn{
-    margin-top: 1rem;
+
+.etc_info_list > li + li{
+    border-top: none;
 }
+
+.etc_link_btn{
+    color: #666;
+}
+
 .etc_link_btn strong{
     display: inline-block;
     font-size: 1.6rem;
@@ -798,6 +823,7 @@ main .visual .inner{
 }
 .etc_link_btn:hover{
     text-decoration: underline;
+    color: #333;
 }
 .etc_menu_wrap{
     width: 33rem;
@@ -919,14 +945,25 @@ main .visual .inner{
 
 @media (max-width: 1420px){
 
+    .header_bg{
+        margin: 2.5rem 0;
+        position: static;
+    }
     .header_bg .inner{
         justify-content: space-between;
+        width: 100%;
+        padding: 0 1.5rem;
+        margin: 0;
     }
     .top_menu{
         display: none;
     }
     .top_right_wrap{
         display: none;
+    }
+
+    main{
+        margin-top: 0;
     }
 
     .search_wrap{
@@ -954,6 +991,24 @@ main .visual .inner{
     .main_content_wrap .inner {
         justify-content: space-between;
         padding: 2rem 1.5rem;
+        margin: 0 auto;
+        height: auto;
+    }
+
+    .main_slide_wrap{
+        flex-shrink: 0;
+    }
+
+    .main_slde_list li{
+        width: 100%;
+    }
+
+    .main_business_list > li > a {
+        padding: 1rem;
+    }
+
+    .main_business_list > li > a > p {
+        font-size: 1.2rem;
     }
 
     .notice_wrap .inner {
@@ -963,6 +1018,11 @@ main .visual .inner{
     .notice_area {
         width: 60%;
     }
+
+    .notice_tab_item > a {
+        font-size: 1.3rem;
+    }
+
     .notice_side {
         width: 38%;
     }
@@ -971,12 +1031,10 @@ main .visual .inner{
         width: 100%;
     }
 
-    .task_wrap {
-        padding: 0 1.5rem;
-    }
-
     .task_list{
-        width: 100%;
+        width:100%;
+        grid-template-columns:repeat(auto-fit, minmax(12.5rem,1fr));
+        row-gap: 2rem;
     }
 
     .etc_wrap .inner{
@@ -994,6 +1052,19 @@ main .visual .inner{
     .etc_menu_wrap{
         width: 52%;
     }
+    .etc_info_list > li{    
+        padding: 0.8rem 0.5rem;
+        line-height: 1.3;
+    }
+
+    .etc_link_btn strong {
+        display: block;
+        font-size: 1.2rem;
+    }
+
+    .etc_menu_list a {
+        font-size: 1.5rem;
+    }
 
     .footer_wrap{
         height: auto;
@@ -1001,8 +1072,16 @@ main .visual .inner{
     .footer_wrap .inner{
         flex-direction: column;
         height: auto;
+        width: 100%;
     }
 
+    .footer_menu_list {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .footer_menu_list li {
+        flex-grow: 1;
+    }
     .footer_menu_list li + li {
         border-left: none;
     }
@@ -1016,4 +1095,58 @@ main .visual .inner{
         display: flex;
         justify-content: center;
     }
+
+    .bottom_wrap .inner {
+        width: 100%;
+        flex-direction: column;
+        padding: 0 1.5rem;
+        gap: 1rem;
+    }
+    .bottom_wrap .inner > img{
+        display: none;
+    }
+
+    
+}
+
+@media (max-width: 768px) {
+    .main_content_wrap .inner {
+        flex-direction: column;
+        height: auto;
+    }
+    .main_slide_wrap{
+        margin: 0 auto;
+    }
+    .main_business_wrap{
+        padding: 2rem 0;
+        flex: auto;
+    }
+
+    .notice_wrap .inner {
+        flex-direction: column;
+        padding: 0 1.5rem;
+    }
+
+    .notice_area {
+        width: 100%;
+    }
+
+    .notice_side {
+        width: 100%;
+        margin-top: 2rem;
+    }
+
+    .etc_wrap .inner{
+        flex-direction: column;
+        padding: 0 1.5rem;
+    }
+
+    .etc_info_wrap{
+        width: 100%;
+    }
+    .etc_menu_wrap{
+        width: 100%;
+        margin-top: 2rem;
+    }
+
 }
