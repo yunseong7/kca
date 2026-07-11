@@ -239,7 +239,7 @@ nav{
 
 
 .mobile_menu_bg{
-    display: block;
+    display: none;
     position: fixed;
     inset: 0;
     z-index: 100;
