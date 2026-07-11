@@ -1,6 +1,6 @@
 $(function () {
     $(".btn_search").on("click", function () {
-        $(".search_box").toggleClass("on");
+        $(".search_box_wrap").toggleClass("on");
     });
     var main_slide = new Swiper('.main_slide_wrap', {
         loop: true,
@@ -85,7 +85,7 @@ $(function () {
     );
 
     $(".close_icon").on("click", function () {
-        $(".search_box").removeClass("on");
+        $(".search_box_wrap").removeClass("on");
     });
 
     // 탭메뉴로 인해 해결이 어려워 gpt에게 도움 요청함.
